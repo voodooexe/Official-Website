@@ -3,10 +3,15 @@
 <head>
   <meta name="p:domain_verify" content="42fd9ec3e370aec8f8af06b62b4b1cd4"/>
   <meta charset="UTF-8">
+  <meta name="author" content="Zhalgas Tuken">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#FF0002">
-  <meta name="description" content="Find Voodoo Doll across social media.">
-  <title>Voodoo Doll</title>
+  <meta name="description" content="Zhalgas Tuken (Voodoo Doll), game developer and founder of Collapse Studios in Kazakhstan. Four competition placements and 2,000,000 KZT in team prizes.">
+  <meta property="og:title" content="Voodoo Doll | Founder of Collapse Studios">
+  <meta property="og:description" content="Game developer from Kazakhstan. Four competition placements, 2,000,000 KZT in team prizes, and founder of Collapse Studios.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Collapse Studios">
+  <title>Voodoo Doll | Founder of Collapse Studios</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
@@ -18,18 +23,351 @@
     </video>
   </div>
 
+  <nav class="site-nav" aria-label="Page sections">
+    <a href="#top">Top</a>
+    <a href="#studio">Studio</a>
+    <a href="#projects">Projects</a>
+    <a href="#awards">Achievements</a>
+    <a href="#journey">Journey</a>
+    <a href="#art">Art</a>
+    <a href="#links">Contact</a>
+  </nav>
+
   <main class="page-shell">
+
+    <!-- HERO -->
     <section class="page-section title-section" id="top" aria-labelledby="page-title">
       <div class="section-inner title-panel playful-panel">
+        <p class="eyebrow">Founder &amp; CEO · Collapse Studios</p>
         <h1 id="page-title" class="site-title accent" aria-label="Voodoo Doll">Voodoo Doll</h1>
-        <p class="intro">Hello! I'm Voodoo Doll, an 18 y.o. graphic design hobbyist from Kazakhstan and this is my portfolio. I'm open for collaborations.</p>
+        <p class="intro">I'm Zhalgas, also known as Voodoo Doll: an 18-year-old game developer from Kazakhstan. I've been making games since middle school, and what started as a hobby is now a company. I founded Collapse Studios in 2024, and my teams have taken four podium finishes in game jams and hackathons.</p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">See the games</a>
+          <a class="btn" href="#links">Get in touch</a>
+        </div>
+
+        <div class="stat-row">
+          <div class="stat reveal-item"><span class="stat-value">2M+ KZT</span><span class="stat-label">Team prizes won</span></div>
+          <div class="stat reveal-item"><span class="stat-value">1st</span><span class="stat-label">GDC Game Jam 2025</span></div>
+          <div class="stat reveal-item"><span class="stat-value">4</span><span class="stat-label">Podium finishes</span></div>
+          <div class="stat reveal-item"><span class="stat-value">2024</span><span class="stat-label">Studio founded</span></div>
+        </div>
       </div>
     </section>
 
-    <section class="page-section portfolio-section" id="portfolio" aria-labelledby="portfolio-title">
+    <!-- STUDIO -->
+    <section class="page-section compact-section" id="studio" aria-labelledby="studio-title">
+      <div class="section-inner wide-panel playful-panel">
+        <p class="eyebrow">The company</p>
+        <h2 id="studio-title"><span class="accent">Collapse Studios</span></h2>
+        <p class="section-copy">An independent game studio from Almaty, Kazakhstan, developing and publishing its own original games.</p>
+
+        <div class="split">
+          <div class="media-slot media-wide" data-label="Studio reel · Media/Studio/reel.mp4">
+            <video autoplay muted loop playsinline preload="auto" poster="./Media/Studio/reel-poster.webp">
+              <source src="./Media/Studio/reel.mp4" type="video/mp4" onerror="this.closest('video').remove()">
+            </video>
+          </div>
+
+          <div class="pillars">
+            <div class="mini-card reveal-item">
+              <h3>Members</h3>
+              <p>A focused team of four: 2 artists, 1 sound designer and 1 programmer.</p>
+            </div>
+            <div class="mini-card reveal-item">
+              <h3>Style</h3>
+              <p>A recognizable art direction that sets our games apart from the rest of the industry.</p>
+            </div>
+            <div class="mini-card reveal-item">
+              <h3>Inventive</h3>
+              <p>Fresh game design ideas, tested under real deadlines in competitions where we have already won awards.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subhead">Where we're going</h3>
+        <ol class="roadmap">
+          <li class="reveal-item"><span class="step">01</span><strong>Compete</strong><span>Game jams and hackathons as a testing ground. Four podium finishes so far.</span></li>
+          <li class="reveal-item"><span class="step">02</span><strong>Build</strong><span>Collapse Studios, founded in April 2024, turning proven prototypes into full games.</span></li>
+          <li class="reveal-item"><span class="step">03</span><strong>Publish</strong><span>Original, memorable games delivered to players worldwide.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="page-section compact-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-inner wide-panel playful-panel">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="projects-title"><span class="accent">Projects</span></h2>
+        <p class="section-copy">Prototypes built under competition deadlines, from one week down to two days. Three of four placed on the podium.</p>
+
+        <div class="project-grid">
+          <article class="project-card reveal-item">
+            <div class="media-slot media-wide" data-label="Bombergirl · gameplay"><video autoplay muted loop playsinline preload="auto"><source src="./Media/Projects/project-1.mp4" type="video/mp4" onerror="this.closest('video').remove()">
+              </video>
+            </div>
+            <div class="project-body">
+              <span class="tag">GDC Game Jam · 1st Place</span>
+              <h3>Bombergirl</h3>
+              <p>A fast-paced 2D platformer in the spirit of classic console platformers, built from scratch in a single week.</p>
+              <p class="meta">Unity Engine · 2 People · 1 Week of Work</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal-item">
+            <div class="media-slot media-wide" data-label="Frostbite · gameplay"><video autoplay muted loop playsinline preload="auto"><source src="./Media/Projects/project-3.mp4" type="video/mp4" onerror="this.closest('video').remove()">
+              </video>
+            </div>
+            <div class="project-body">
+              <span class="tag">Decentrathon 3.0 · 3rd Place</span>
+              <h3>Frostbite</h3>
+              <p>A ping-pong inspired arcade game, designed, built and pitched in two days.</p>
+              <p class="meta">Unity Engine · 2 People · Made in 2 Days</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal-item">
+            <div class="media-slot media-wide" data-label="Ad Astra Per Aspera · gameplay"><video autoplay muted loop playsinline preload="auto"><source src="./Media/Projects/project-2.mp4" type="video/mp4" onerror="this.closest('video').remove()">
+              </video>
+            </div>
+            <div class="project-body">
+              <span class="tag">NASA Space Apps Challenge · 3rd Place</span>
+              <h3>Ad Astra Per Aspera</h3>
+              <p>A top-down space shooter with bullet-hell elements. The original build was lost, so this preview is animated from the surviving key art.</p>
+              <p class="meta">Unity Engine · 4 People · Made in 2 Days</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal-item">
+            <div class="media-slot media-wide" data-label="Barracuda Club · gameplay"><video autoplay muted loop playsinline preload="auto"><source src="./Media/Projects/project-4.mp4" type="video/mp4" onerror="this.closest('video').remove()">
+              </video>
+            </div>
+            <div class="project-body">
+              <span class="tag">In development</span>
+              <h3>Barracuda Club</h3>
+              <p>My personal project, currently in development.</p>
+              <p class="meta">Unity Engine · PC</p>
+            </div>
+          </article>
+        </div>
+        <!-- To link a project, add inside .project-body:
+             <a class="chip-link" href="https://..." target="_blank" rel="noopener noreferrer">Play ↗</a> -->
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="page-section compact-section" id="awards" aria-labelledby="awards-title">
+      <div class="section-inner wide-panel playful-panel achievement-panel">
+        <p class="eyebrow">Track record</p>
+        <h2 id="awards-title"><span class="accent">Achievements</span></h2>
+        <p class="section-copy">Competitive results, team leadership, and practical experience building games in Kazakhstan's growing technology ecosystem.</p>
+
+        <ul class="achievement-highlights" aria-label="Selected achievement highlights">
+          <li class="achievement-highlight achievement-highlight-money">
+            <strong>2,000,000+ KZT</strong>
+            <span>Combined prizes</span>
+          </li>
+          <li class="achievement-highlight">
+            <strong>4 Podium Finishes</strong>
+            <span>1st GDC Game Jam · 3rd ×3</span>
+          </li>
+          <li class="achievement-highlight">
+            <strong>Team Leadership</strong>
+            <span>Teams of 2–4 shipping in 2 days to 1 week</span>
+          </li>
+        </ul>
+
+        <section class="achievement-group" aria-labelledby="competition-results-title">
+          <h3 class="achievement-group-title" id="competition-results-title">Competition results</h3>
+          <ul class="award-list">
+            <li class="award award-featured reveal-item">
+              <div class="award-main">
+                <span class="place">1st</span>
+              <div class="award-copy">
+                <div class="award-heading"><span class="award-name">GDC Game Jam</span><span class="award-date">Apr 2025</span></div>
+                <p class="award-description">Won 1st place with "SBIL IT" team for "Bombergirl", demonstrating fast prototyping and effective collaboration under a competition deadline. The whole competition took 1 week.</p>
+              </div>
+              <span class="award-result"><strong class="award-amount">1,000,000 KZT</strong><span class="award-tag-label">Prize</span></span>
+              </div>
+              <figure class="certificate-preview" aria-label="GDC Game Jam first-place certificate">
+                  <img src="./Certificates/gdc-game-jam.png"
+                      alt="Official GDC Game Jam first-place certificate"
+                      loading="lazy">
+              </figure>
+            </li>
+            <li class="award award-leadership reveal-item">
+              <div class="award-main">
+                <span class="place">3rd</span>
+              <div class="award-copy">
+                <div class="award-heading"><span class="award-name">Decentrathon 3.0 · GameJam</span><span class="award-date">May 2025</span></div>
+                <p class="award-description">Led the team through the development and presentation of "Frostbite", earning third place in the GameJam track.</p>
+              </div>
+              <span class="award-result"><strong class="award-amount">1,000,000 KZT</strong><span class="award-tag-label">Prize</span></span>
+              </div>
+              <figure class="certificate-preview"
+                      aria-label="Decentrathon 3.0 third-place certificate">
+                  <img src="./Certificates/decentrathon-3.png"
+                      alt="Decentrathon 3.0 third-place certificate"
+                      loading="lazy">
+              </figure>
+            </li>
+            <li class="award reveal-item">
+              <div class="award-main">
+                <span class="place">3rd</span>
+              <div class="award-copy">
+                <div class="award-heading"><span class="award-name">NASA Space Apps Challenge</span><span class="award-date">Oct 2024</span></div>
+                <p class="award-description">Placed third at the regional stage in Oskemen, Kazakhstan, as part of a team tackling a real-world challenge.</p>
+              </div>
+              <span class="award-result"><strong class="award-amount">$70</strong><span class="award-tag-label">Prize</span></span>
+              </div>
+            
+              <figure class="certificate-preview" aria-label="NASA Space Apps Challenge third-place certificate">
+                <img src="./Certificates/nasa-space-apps.png" alt="NASA Space Apps Challenge third-place certificate" loading="lazy">
+              </figure>
+            </li>
+            <li class="award reveal-item">
+              <div class="award-main">
+                <span class="place">3rd</span>
+              <div class="award-copy">
+                <div class="award-heading"><span class="award-name">Semey Game Jam 2.0</span><span class="award-date">Apr 2024</span></div>
+                <p class="award-description">Earned third place as a member of SBIL Developers at the Digital Future game development festival.</p>
+              </div>
+              <span class="award-result"><strong class="award-amount">$200</strong><span class="award-tag-label">Prize</span></span>
+              </div>
+            
+              <figure class="certificate-preview" aria-label="Semey Game Jam 2.0 third-place certificate">
+                <img src="./Certificates/semey-game-jam-2.png" alt="Semey Game Jam 2.0 third-place certificate" loading="lazy">
+              </figure>
+            </li>
+          </ul>
+        </section>
+
+        <section class="achievement-group" aria-labelledby="academic-milestones-title">
+          <h3 class="achievement-group-title" id="academic-milestones-title">Academic &amp; industry milestones</h3>
+          <ul class="award-list">
+            <li class="award reveal-item">
+              <div class="award-main">
+                <span class="place">★</span>
+              <div class="award-copy">
+                <div class="award-heading"><span class="award-name">Digital Bridge 2025</span><span class="award-date">Oct 2025</span></div>
+                <p class="award-description">Presented an original game project in the GameDev Zone and received a Letter of Appreciation for its creativity, technical expertise, and professionalism.</p>
+              </div>
+              <span class="award-result"><strong class="award-amount award-amount-text">Industry recognition</strong><span class="award-tag-label">Letter of Appreciation</span></span>
+              </div>
+              <figure class="certificate-preview"
+                      aria-label="Digital Bridge 2025 letter of appreciation">
+
+                  <img src="./Certificates/digital-bridge-2025.png"
+                      alt="Official Digital Bridge 2025 letter of appreciation"
+                      loading="lazy">
+              </figure>
+            </li>
+            <li class="award reveal-item">
+              <div class="award-main">
+                <span class="place">↗</span>
+              <div class="award-copy">
+                <div class="award-heading"><span class="award-name">Mango Development · Internship</span><span class="award-date">Feb–Mar 2025</span></div>
+                <p class="award-description">Built practical Unity and C# experience across scene creation, physics, animation, UI integration, debugging, and testing.</p>
+              </div>
+              <span class="award-result"><strong class="award-amount award-amount-text">Unity · C#</strong><span class="award-tag-label">Practical experience</span></span>
+              </div>
+            
+              <figure class="certificate-preview" aria-label="Mango Development internship certificate">
+                <img src="./Certificates/mango-development-internship.png" alt="Mango Development internship certificate" loading="lazy">
+              </figure>
+            </li>
+          </ul>
+        </section>
+
+        <section class="achievement-group" aria-labelledby="additional-participation-title">
+          <h3 class="achievement-group-title" id="additional-participation-title">Additional participation</h3>
+          <ul class="award-list">
+            <li class="award reveal-item">
+              <div class="award-main">
+                <span class="place">•</span>
+              <div class="award-copy">
+                <div class="award-heading"><span class="award-name">GameConnect</span><span class="award-date">Jul 2024</span></div>
+                <p class="award-description">Contributed to "Fortress of Sun" with SBIL IT and completed a game development bootcamp led by industry professionals.</p>
+              </div>
+              <span class="award-result"><strong class="award-amount award-amount-text">Astana Hub</strong><span class="award-tag-label">Game development</span></span>
+              </div>
+            
+              <figure class="certificate-preview" aria-label="GameConnect participation certificate">
+                <img src="./Certificates/gameconnect.png" alt="GameConnect participation certificate" loading="lazy">
+              </figure>
+            </li>
+            <li class="award reveal-item">
+              <div class="award-main">
+                <span class="place">•</span>
+              <div class="award-copy">
+                <div class="award-heading"><span class="award-name">Decentrathon 2.0</span><span class="award-date">Oct 2024</span></div>
+                <p class="award-description">Participated in the technology event, exploring innovation-focused tracks and engaging with the wider technology community.</p>
+              </div>
+              <span class="award-result"><strong class="award-amount award-amount-text">Participation</strong><span class="award-tag-label">Technology event</span></span>
+              </div>
+            
+              <figure class="certificate-preview" aria-label="Decentrathon 2.0 participation certificate">
+                <img src="./Certificates/decentrathon-2.png" alt="Decentrathon 2.0 participation certificate" loading="lazy">
+              </figure>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="page-section compact-section" id="journey" aria-labelledby="journey-title">
+      <div class="section-inner wide-panel playful-panel">
+        <p class="eyebrow">Background</p>
+        <h2 id="journey-title"><span class="accent">Journey</span></h2>
+
+        <div class="split split-even journey-layout">
+          <div class="journey-grid" aria-label="Experience and education">
+            <article class="journey-card journey-card-featured reveal-item">
+              <span class="journey-kind">Leadership</span>
+              <span class="journey-date">Apr 2024 – Present</span>
+              <h3>Founder &amp; CEO</h3>
+              <p>Collapse Studios · Almaty, Kazakhstan. Leading a studio that develops and publishes its own games.</p>
+            </article>
+            <article class="journey-card reveal-item">
+              <span class="journey-kind">Higher education</span>
+              <span class="journey-date">Sep 2026 – Jun 2030</span>
+              <h3>Bachelor of Game Development</h3>
+              <p>Kazakh-British Technical University (KBTU). Currently in first year.</p>
+            </article>
+            <article class="journey-card reveal-item">
+              <span class="journey-kind">School</span>
+              <span class="journey-date">Sep 2021 – Jun 2026</span>
+              <h3>High School Diploma</h3>
+              <p>Kazakh-Turkish Lyceum for gifted students.</p>
+            </article>
+          </div>
+
+          <div class="facts">
+            <div class="mini-card reveal-item">
+              <h3>Strengths</h3>
+              <p class="chips"><span>Leadership</span><span>Entrepreneurship</span><span>Decision-Making</span></p>
+            </div>
+            <div class="mini-card reveal-item">
+              <h3>Languages</h3>
+              <p class="chips"><span>Kazakh</span><span>Russian</span><span>English</span><span class="soft">Turkish</span><span class="soft">French</span></p>
+            </div>
+            <div class="mini-card reveal-item">
+              <h3>Curious about</h3>
+              <p class="chips"><span>Mathematics</span><span>Philosophy</span><span>Linguistics</span><span>History</span><span>Music</span><span>Film</span><span>Games</span><span>Art</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ART PORTFOLIO -->
+    <section class="page-section portfolio-section" id="art" aria-labelledby="portfolio-title">
       <div class="section-inner portfolio-heading-panel playful-panel">
         <div class="portfolio-heading-row">
-          <h2 id="portfolio-title"><span class="accent">Portfolio</span></h2>
+          <h2 id="portfolio-title"><span class="accent">Designs</span></h2>
+          <p class="portfolio-intro">A selection of my visual work that I do as a hobby.</p>
         </div>
       </div>
 
@@ -43,15 +381,6 @@
               <button class="artwork-thumb" type="button" data-full="./Portfolio/Icons/4.png" aria-label="View icon artwork 4"><img src="./Portfolio/Thumbnails/Icons/4.webp" decoding="async" alt="Pink anime-inspired illustration" loading="lazy"></button>
               <button class="artwork-thumb" type="button" data-full="./Portfolio/Icons/5.png" aria-label="View icon artwork 5"><img src="./Portfolio/Thumbnails/Icons/5.webp" decoding="async" alt="Blue-toned portrait illustration" loading="lazy"></button>
               <button class="artwork-thumb" type="button" data-full="./Portfolio/Icons/6.png" aria-label="View icon artwork 6"><img src="./Portfolio/Thumbnails/Icons/6.webp" decoding="async" alt="Red and white wing illustration" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Icons/7.png" aria-label="View icon artwork 7"><img src="./Portfolio/Thumbnails/Icons/7.webp" decoding="async" alt="" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Icons/8.png" aria-label="View icon artwork 8"><img src="./Portfolio/Thumbnails/Icons/8.webp" decoding="async" alt="" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Icons/9.png" aria-label="View icon artwork 9"><img src="./Portfolio/Thumbnails/Icons/9.webp" decoding="async" alt="" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Icons/10.png" aria-label="View icon artwork 10"><img src="./Portfolio/Thumbnails/Icons/10.webp" decoding="async" alt="" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Icons/11.png" aria-label="View icon artwork 11"><img src="./Portfolio/Thumbnails/Icons/11.webp" decoding="async" alt="" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Icons/12.png" aria-label="View icon artwork 12"><img src="./Portfolio/Thumbnails/Icons/12.webp" decoding="async" alt="" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Icons/13.png" aria-label="View icon artwork 13"><img src="./Portfolio/Thumbnails/Icons/13.webp" decoding="async" alt="" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Icons/14.png" aria-label="View icon artwork 14"><img src="./Portfolio/Thumbnails/Icons/14.webp" decoding="async" alt="" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Icons/15.png" aria-label="View icon artwork 15"><img src="./Portfolio/Thumbnails/Icons/15.webp" decoding="async" alt="" loading="lazy"></button>
             </div>
           </article>
 
@@ -60,21 +389,6 @@
             <div class="artwork-grid artwork-grid-posters">
               <button class="artwork-thumb" type="button" data-full="./Portfolio/Posters/1.png" aria-label="View poster artwork 1"><img src="./Portfolio/Thumbnails/Posters/1.webp" decoding="async" alt="Blue and white illustrated poster" loading="lazy"></button>
               <button class="artwork-thumb" type="button" data-full="./Portfolio/Posters/2.png" aria-label="View poster artwork 2"><img src="./Portfolio/Thumbnails/Posters/2.webp" decoding="async" alt="Colorful collage-style illustrated poster" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Posters/3.png" aria-label="View poster artwork 3"><img src="./Portfolio/Thumbnails/Posters/3.webp" decoding="async" alt="Yellow and red typographic poster" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Posters/4.png" aria-label="View poster artwork 4"><img src="./Portfolio/Thumbnails/Posters/4.webp" decoding="async" alt="" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Posters/5.png" aria-label="View poster artwork 5"><img src="./Portfolio/Thumbnails/Posters/5.webp" decoding="async" alt="" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Posters/6.png" aria-label="View poster artwork 6"><img src="./Portfolio/Thumbnails/Posters/6.webp" decoding="async" alt="" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Posters/7.png" aria-label="View poster artwork 7"><img src="./Portfolio/Thumbnails/Posters/7.webp" decoding="async" alt="" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Posters/8.png" aria-label="View poster artwork 8"><img src="./Portfolio/Thumbnails/Posters/8.webp" decoding="async" alt="" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Posters/9.png" aria-label="View poster artwork 9"><img src="./Portfolio/Thumbnails/Posters/9.webp" decoding="async" alt="" loading="lazy"></button>
-            </div>
-          </article>
-
-          <article class="portfolio-card portfolio-type">
-            <h3>Typography</h3>
-            <div class="artwork-grid artwork-grid-type">
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Typography/1.png" aria-label="View typography artwork 1"><img src="./Portfolio/Thumbnails/Typography/1.webp" decoding="async" alt="White experimental lettering on black" loading="lazy"></button>
-              <button class="artwork-thumb" type="button" data-full="./Portfolio/Typography/2.png" aria-label="View typography artwork 2"><img src="./Portfolio/Thumbnails/Typography/2.webp" decoding="async" alt="Gold ornamental experimental lettering" loading="lazy"></button>
             </div>
           </article>
       </div>
@@ -88,14 +402,18 @@
       <p class="lightbox-caption" aria-live="polite"></p>
     </dialog>
 
+    <!-- CONTACT -->
     <section class="page-section links-section" id="links" aria-labelledby="links-title">
       <div class="section-inner links-panel playful-panel">
-        <h2 id="links-title"><span class="accent">Links</span></h2>
+        <p class="eyebrow">Investors · Publishers · Collaborators</p>
+        <h2 id="links-title"><span class="accent">Let's Talk</span></h2>
+        <p class="section-copy">Interested in Collapse Studios as an investor, publisher or collaborator? Write to me directly or find me below.</p>
+        <p class="chips chips-center"><span>Investment</span><span>Publishing</span><span>Partnerships</span></p>
 
         <nav class="social-links" aria-label="Social media links">
           <a href="https://www.linkedin.com/in/zhalgas-tuken/" target="_blank" rel="noopener noreferrer">
             <img src="Icons/linkedin.png" alt="" class="social-icon">
-            <span>LinkedIn</span>
+            <span>LinkedIn</span> 
             <span class="arrow">↗</span>
           </a>
 
@@ -117,7 +435,7 @@
             <span class="arrow">↗</span>
           </a>
 
-          <a href="mailto:itsvoodoodoll@gmail.com">
+          <a href="mailto:itsvoodoodoll@gmail.com?subject=Collapse%20Studios%20inquiry">
             <img src="Icons/email.png" alt="" class="social-icon">
             <span>Email</span>
             <span class="arrow">↗</span>
@@ -125,12 +443,12 @@
         </nav>
 
         <footer>
-          <p>© <span id="year"></span> Voodoo Doll</p>
-          <p>Vibecoded via ChatGPT</p>
+          <p>© <span id="year"></span> Voodoo Doll · Collapse Studios</p>
+          <p>Almaty, Kazakhstan</p>
         </footer>
       </div>
     </section>
-    
+
   </main>
 </body>
 </html>

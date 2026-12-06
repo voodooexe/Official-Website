@@ -9,6 +9,7 @@
   const links = [...document.querySelectorAll(".social-links a")];
   const cards = [...document.querySelectorAll(".portfolio-card")];
   const thumbnails = [...document.querySelectorAll(".artwork-thumb")];
+  const reveals = [...document.querySelectorAll(".reveal-item")];
   const heading = document.querySelector("#page-title");
 
   // Controlled randomness: each visit gets a slightly different motion rhythm.
@@ -22,7 +23,7 @@
   const randomBetween = (min, max) => min + random() * (max - min);
 
   if (reduceMotion || !("IntersectionObserver" in window)) {
-    [...panels, ...links, ...cards, ...thumbnails].forEach((el) => el.classList.add("is-visible"));
+    [...panels, ...links, ...cards, ...thumbnails, ...reveals].forEach((el) => el.classList.add("is-visible"));
   } else {
     document.body.classList.add("motion-ready");
 
@@ -61,6 +62,15 @@
       el.style.setProperty("--thumb-delay", `${(index % 6) * 50 + randomBetween(0, 70)}ms`);
       el.style.setProperty("--thumb-origin", `${randomBetween(42, 58).toFixed(1)}% ${randomBetween(42, 58).toFixed(1)}%`);
       el.style.setProperty("--thumb-tilt", `${randomBetween(-1.8, 1.8).toFixed(2)}deg`);
+      revealObserver.observe(el);
+    });
+
+    // New content blocks (stats, project cards, awards, timeline): same motion language, staggered by position in their group.
+    reveals.forEach((el) => {
+      const siblings = el.parentElement ? [...el.parentElement.children].filter((c) => c.classList.contains("reveal-item")) : [el];
+      const index = Math.max(0, siblings.indexOf(el));
+      el.style.setProperty("--reveal-item-delay", `${index * 80 + randomBetween(0, 60)}ms`);
+      el.style.setProperty("--reveal-item-tilt", `${randomBetween(-1.2, 1.2).toFixed(2)}deg`);
       revealObserver.observe(el);
     });
   }
